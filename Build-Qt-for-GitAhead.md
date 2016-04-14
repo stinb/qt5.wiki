@@ -1,3 +1,11 @@
+Because we use Qt under the terms of the LGPL license, you have
+the right to tweak and replace the Qt libraries with your own build
+of Qt. We recommend starting from the gitahead branch of this fork
+and it's associated qtbase submodule fork to get any modifications
+that have not yet made their way into upstream Qt. If any of these
+directions are broken or unclear, please contact us at
+support@gitahead.com
+
 #### Install dependencies (Win):
     # Install Perl (e.g. Strawberry Perl or ActiveState Perl).
     # Add perl.exe to PATH (if it wasn't added by the installer).
