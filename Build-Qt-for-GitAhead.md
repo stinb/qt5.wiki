@@ -1,4 +1,4 @@
-Because we use Qt under the terms of the LGPL license, you have
+Because GitAhead uses Qt under the terms of the LGPL license, you have
 the right to tweak and replace the Qt libraries with your own build
 of Qt. We recommend starting from the gitahead branch of this fork
 and it's associated qtbase submodule fork to get any modifications
