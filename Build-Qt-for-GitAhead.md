@@ -33,7 +33,7 @@ support@gitahead.com.
     nmake
 
 #### Install libraries (Mac):
-    # Copy frameworks from path/to/qt5/qtbase/lib into the same directory as the GitAhead.app bundle.
+    # Copy frameworks from path/to/qt5/qtbase/lib into /usr/local/qt.
     # These frameworks will be loaded instead of the ones inside of the GitAhead bundle.
 
 #### Install libraries (Win):
